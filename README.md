@@ -2,7 +2,7 @@
 
 **Applied Mathematics Graduate · SciPy Open-Source Contributor · Aspiring Data Analyst**
 
-I turn large, messy datasets into clear, actionable insights — pairing an MS in Applied Mathematics with a foundation in Civil Engineering. Currently a Program Analyst and Research Assistant at Northeastern University, and seeking full-time Analyst roles, open to relocation across the USA.
+I turn large, messy datasets into clear, actionable insights, pairing an MS in Applied Mathematics with a foundation in Civil Engineering. Currently a Program Analyst and Research Assistant at Northeastern University, and seeking full-time Analyst roles, open to relocation across the USA.
 
 <p align="center">
   <a href="https://kushala-manjunath.github.io/portfolio/">
@@ -20,13 +20,13 @@ I turn large, messy datasets into clear, actionable insights — pairing an MS i
 
 ## 🎓 Education
 
-- **M.S. Applied Mathematics** — Northeastern University · Dec 2025
-- **B.E. Civil Engineering** — JSS Science and Technology University · Jul 2023
+- **M.S. Applied Mathematics** - Northeastern University · Dec 2025
+- **B.E. Civil Engineering** - JSS Science and Technology University · Jul 2023
 
 ## 💼 Currently
 
-- **Program Analyst**, Northeastern University — enrollment and payroll data for a city-funded youth employment initiative serving 3,000+ students
-- **Research Assistant** — validating Mathieu special functions for **SciPy**, merged into the official repository and acknowledged in a peer-reviewed paper
+- **Program Analyst**, Northeastern University - enrollment and payroll data for a city-funded youth employment initiative serving 3,000+ students
+- **Research Assistant** - validating Mathieu special functions for **SciPy**, merged into the official repository and acknowledged in a peer-reviewed paper
 
 ## 🛠️ Toolkit
 
