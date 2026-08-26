@@ -15,7 +15,7 @@ I'm passionate about leveraging mathematical modeling, data analysis, and engine
   <a href="https://linkedin.com/in/kushala-rani">
     <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" alt="LinkedIn"/>
   </a>
-  <a href="mailto:talakadmanjunath.k@northeastern.edu">
+  <a href="mailto:kushalatalakad@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Drop_A_Line-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=EA4335" alt="Email"/>
   </a>
 </p>

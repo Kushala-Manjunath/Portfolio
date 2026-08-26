@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Case study: statistical analysis of COVID-19 lockdown impact on student time allocation, digital behavior, and health outcomes by Kushala Rani Talakad Manjunath."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <title>COVID-19 Impact on Student Behavior | Case Study</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="../index.html#hero">Kushala Rani</a>
+        <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+          <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav-list">
+            <span class="nav-toggle-line"></span>
+            <span class="nav-toggle-line"></span>
+            <span class="nav-toggle-line"></span>
+            <span class="sr-only">Menu</span>
+          </button>
+          <div class="nav-actions">
+            <ul id="site-nav-list" class="site-nav-list">
+              <li><a href="../index.html#about">About</a></li>
+              <li><a href="../index.html#skills">Skills</a></li>
+              <li><a href="../experience.html">Experience</a></li>
+              <li><a href="../projects.html">Projects</a></li>
+              <li><a href="../index.html#contact">Contact</a></li>
+              <li>
+                <a class="resume-link" href="../resume.html">Resume</a>
+              </li>
+            </ul>
+            <button class="theme-toggle" aria-label="Toggle color theme">
+              <img class="theme-icon" src="../assets/icons/theme-light.svg" alt="" aria-hidden="true" />
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="detail-header">
+        <div class="container">
+          <a class="detail-back" href="../index.html#projects">← Back to projects</a>
+          <div class="detail-hero">
+            <div>
+              <h1>COVID-19 Impact on Student Behavior</h1>
+              <div class="detail-summary">
+                <p>
+                  A statistical study of how lockdown reshaped student life. Using 1,182 survey responses, I modeled the
+                  relationships between time-allocation patterns, digital platform use, and health outcomes to identify
+                  which behaviors actually protected student wellbeing and learning satisfaction during the pandemic.
+                </p>
+                <p>
+                  The work paired careful data-quality remediation with an inferential toolkit of chi-square tests, ANOVA,
+                  and logistic and ordinal regression, so that each reported effect could be defended, not just observed.
+                </p>
+              </div>
+            </div>
+            <dl class="detail-meta">
+              <div>
+                <dt>Timeline</dt>
+                <dd>Jan 2025 – Apr 2025</dd>
+              </div>
+              <div>
+                <dt>Role</dt>
+                <dd>Statistical Analyst</dd>
+              </div>
+              <div>
+                <dt>Stack</dt>
+                <dd>R, tidyverse, ggplot2, MASS (ordinal regression)</dd>
+              </div>
+              <div>
+                <dt>Dataset</dt>
+                <dd>1,182 student survey responses</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="detail-section">
+        <div class="container">
+          <h2>Approach</h2>
+          <ul>
+            <li>
+              Audited the raw survey export for missing values and categorical inconsistencies (inconsistent labels, free
+              text in coded fields, implausible values), and documented every remediation decision before analysis began.
+            </li>
+            <li>
+              Used chi-square tests of independence to screen categorical associations between device type, activity
+              patterns, and self-reported outcomes.
+            </li>
+            <li>
+              Applied ANOVA to compare mean time allocation across groups, checking normality and homogeneity-of-variance
+              assumptions rather than assuming them.
+            </li>
+            <li>
+              Fit logistic regression for binary outcomes (weight change) and ordinal regression for Likert-scale
+              outcomes (learning satisfaction, digital engagement), keeping the model family matched to the response
+              type.
+            </li>
+            <li>
+              Built supporting visualizations in ggplot2 so the findings could be read by an educational-planning
+              audience without a statistics background.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="detail-section section-alt">
+        <div class="container">
+          <h2>Findings</h2>
+          <ul>
+            <li>
+              <strong>Physical activity was the critical protective factor for health.</strong> Time spent on physical
+              activity was the strongest predictor of favorable weight-change outcomes, holding other lockdown
+              behaviors constant.
+            </li>
+            <li>
+              <strong>Device type shaped engagement.</strong> Tablet users reported meaningfully higher digital
+              engagement than smartphone or laptop users, a result with direct implications for how remote learning
+              materials are designed and distributed.
+            </li>
+            <li>
+              Time-allocation patterns during lockdown predicted learning satisfaction, pointing to structured daily
+              routines rather than raw screen time as the lever worth pulling.
+            </li>
+            <li>
+              Delivered findings as a written report with supporting visualizations aimed at educational planning
+              decisions.
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> Kushala Rani Talakad Manjunath.</p>
+      </div>
+    </footer>
+
+    <script src="../js/main.js" defer></script>
+  </body>
+</html>

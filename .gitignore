@@ -1,3 +1,6 @@
 # macOS system files
 .DS_Store
 **/.DS_Store
+
+# Local resume working files (LaTeX, drafts)
+resume/
